@@ -5,92 +5,49 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Medie — Sander Tennstrand</title>
     <link rel="stylesheet" href="../css/main.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Archivo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <script src="../js/medie.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
-<body class="medie-page">
-
-    <div class="bobler">
-        <span class="boble b1"></span>
-        <span class="boble b2"></span>
-        <span class="boble b3"></span>
-    </div>
-
+<body>
     <nav>
         <ul>
-            <div>
-                <li><a href="../index.html">Sander Bry Tennstrand</a></li>
-            </div>
-            <div class="links">
-                <li><a href="../index.html#prosjekter">Prosjekter</a></li>
-                <li><a href="../html/medie.html">Medie</a></li>
-                <li><a href="../index.html#kontakt">Kontakt</a></li>
-            </div>
+            <li><a href="../index.html">Sander Bry Tennstrand</a></li>
+            <li class="links">
+                <a href="../index.html#prosjekter">Prosjekter</a>
+                <a href="../html/medie.html">Medie</a>
+                <a href="../index.html#kontakt">Kontakt</a>
+            </li>
         </ul>
     </nav>
 
-    <section class="medie-hero">
-        <div class="medie-hero-innhold">
-            <p class="medie-label">Kreativt arbeid</p>
-            <h1 class="medie-tittel">Medie</h1>
-            <p class="medie-undertittel">Fotografi &amp; reklamefilm</p>
+    <main class="topCard">
+        <div class="omMegTekst">
+            <h1>Medie</h1>
+            <h3>Kreativt arbeid</h3>
+            <p class="introTekst">
+                Velkommen til min medieside. Jeg har lært og bruke kamera og annet tilbehør som tilhører produksjon. Adobe programmer, slik som Photoshop og Premier Pro, og Audition er også noe jeg kan.
+            </p>
         </div>
-        <div class="medie-hero-scroll">
-            <span class="scroll-linje"></span>
+        <div class="omMegBilde">
+            <img src="../img/IMG_6444.JPG" alt="nær foto av et tre">
+            <img src="../img/IMG_4813.JPG" alt="foto av en gutt som sitter">
+            <img src="../img/IMG_6658.JPG.jpg" alt="">
         </div>
-    </section>
+    </main>
 
-    <section class="medie-galleri">
-        <div class="medie-seksjon-header">
-            <h2>Fotografi</h2>
-            <div class="medie-linje"></div>
-        </div>
-        <div class="foto-grid">
-            <div class="foto-item foto-stor reveal">
-                <img src="../img/IMG_4813.JPG" alt="Portrett bilde av en gutt som sitter" loading="lazy">
-                <div class="foto-overlay">
-                    <p class="foto-tag">Portrett</p>
-                </div>
+    <section class="medieVisning">
+        <h1>Reklamefilm</h1>
+        <div class="reklamefilm">
+            <div class="vidTekstInfo">
+                <h3>Hva jeg har lært</h3>
+                <p>
+                    Jeg har lært filming, redigering og sluttføring med Premiere Pro.
+                    Denne videoen viser hvordan jeg bygger tydelig og effektiv visuell kommunikasjon.
+                </p>
             </div>
-            <div class="foto-item reveal">
-                <img src="../img/IMG_6444.JPG" alt="Et close up bilde av et tre" loading="lazy">
-                <div class="foto-overlay">
-                    <p class="foto-tag">Natur</p>
-                </div>
-            </div>
-            <div class="foto-item reveal">
-                <img src="../img/IMG_6658.JPG.jpg" alt="En mann som går over Operahuset i Oslo" loading="lazy">
-                <div class="foto-overlay">
-                    <p class="foto-tag">Urban</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="medie-video-seksjon">
-        <div class="medie-seksjon-header">
-            <h2>Reklamefilm</h2>
-            <div class="medie-linje"></div>
-        </div>
-        <div class="video-cinematic reveal">
-            <div class="video-wrapper">
-                <video controls>
-                    <source src="../vid/JørbækReklame.mp4" type="video/mp4">
-                    Nettleseren din støtter ikke videoavspilling.
-                </video>
-            </div>
-            <div class="video-info">
-                <h3 class="video-tittel">Jørbæk</h3>
-                <p class="video-tekst">Jeg har laget flere reklamefilmer, og denne som vi lagde for Jørbæk er en av dem.<br><br>
-                Jeg har fått kunnskap innenfor filming, rigg og redigering inne i Premier Pro.</p>
-                <div class="video-tags">
-                    <p class="video-tag-chip">Filming</p>
-                    <p class="video-tag-chip">Rigg</p>
-                    <p class="video-tag-chip">Redigering</p>
-                    <p class="video-tag-chip">Premier Pro</p>
-                </div>
-            </div>
+            <video controls>
+                <source src="../vid/JørbækReklame.mp4" type="video/mp4">
+                Nettleseren din støtter ikke videoavspilling.
+            </video>
         </div>
     </section>
 
@@ -99,7 +56,7 @@
             <div class="kontaktTekst">
                 <h1>Ta kontakt.</h1>
                 <p>
-                    Jeg er interessert i å jobbe hardt og lære nye ting. <br><br>
+                    Jeg er interessert i å jobbe hardt og lære nye ting.
                     Ta gjerne kontakt om du vil høre mer eller se mer av prosjektene mine.
                 </p>
             </div>
@@ -107,7 +64,6 @@
                 <ul>
                     <li>
                         <div class="email">
-                            <i class="fa-regular fa-envelope" style="color: rgb(116, 192, 252);"></i>
                             <div class="skrift">
                                 <p>E-POST</p>
                                 <p>sandertennstrand@gmail.com</p>
@@ -117,7 +73,6 @@
                     <li>
                         <a href="https://github.com/Salamander090909" target="_blank" rel="noopener noreferrer" class="link">
                             <div class="email">
-                                <i class="fa-brands fa-github" style="color: rgb(116, 192, 252);"></i>
                                 <div class="skrift">
                                     <p>GITHUB</p>
                                     <p>Salamander090909</p>
@@ -128,7 +83,6 @@
                     <li>
                         <a href="https://www.linkedin.com/in/sander-tennstrand-3451413aa/" class="link">
                             <div class="email">
-                                <i class="fa-brands fa-linkedin" style="color: rgb(116, 192, 252);"></i>
                                 <div class="skrift">
                                     <p>LINKEDIN</p>
                                     <p>sander-tennstrand</p>
