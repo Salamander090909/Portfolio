@@ -500,3 +500,14 @@ span {
     margin-bottom: 100px;
     text-align: left;
 }
+
+.OmMegInfo {
+    max-width: 60ch;
+    line-height: 1.7;
+    font-family: 'Inter', sans-serif;
+}
+
+.CV {
+    color: red;
+    text-decoration: none;
+}
