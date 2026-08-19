@@ -367,7 +367,7 @@ span {
 .popup {
     background-color: #6E9982;
     padding: 30px;
-    border-radius: 8px;
+    border-radius: 30px;
     position: relative;
 }
 
@@ -379,6 +379,7 @@ span {
     height: 500px;
     width: auto;
     padding-left: 50px;
+    border-radius: 50px;
 }
 
 
